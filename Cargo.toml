@@ -58,7 +58,7 @@ icalendar = "0.17.17"
 tokio-cron-scheduler = "0.15.1"
 # Phase 3 — summarizer + anonymizer + scheduler notifications.
 reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls", "blocking"] }
-regex = "1.13.1"
+regex = "1.13.2"
 once_cell = "1.21.4"
 notify-rust = "4.18.0"
 humantime = "2.4.0"
